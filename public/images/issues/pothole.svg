@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="skyP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#051336"/><stop offset="60%" stop-color="#0a2463"/><stop offset="100%" stop-color="#853b16"/></linearGradient>
+    <linearGradient id="roadP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyP)"/>
+  <rect x="0" y="340" width="1200" height="460" fill="url(#roadP)"/>
+  <path d="M90 340 L210 190 L380 210 L380 340 Z" fill="#07193f" opacity=".6"/>
+  <path d="M760 340 L760 150 L980 140 L1100 340 Z" fill="#0a2463" opacity=".65"/>
+  <line x1="0" y1="540" x2="1200" y2="540" stroke="#FF9933" stroke-width="6" stroke-dasharray="48 36" opacity=".55"/>
+  <ellipse cx="620" cy="610" rx="185" ry="52" fill="#090d16" stroke="#FF671F" stroke-width="5" stroke-opacity=".55"/>
+  <ellipse cx="620" cy="618" rx="150" ry="34" fill="#172030"/>
+  <circle cx="570" cy="614" r="9" fill="#3b4d70"/><circle cx="655" cy="622" r="12" fill="#2d3c59"/>
+  <circle cx="960" cy="180" r="65" fill="#FF9933" opacity=".2"/>
+</svg>

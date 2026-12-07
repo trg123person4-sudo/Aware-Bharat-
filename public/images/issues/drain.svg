@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#192542"/><stop offset="100%" stop-color="#2e3f61"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyD)"/>
+  <rect x="0" y="430" width="1200" height="370" fill="#1b2638"/>
+  <ellipse cx="600" cy="620" rx="420" ry="95" fill="#0ea5e9" opacity=".25"/>
+  <ellipse cx="600" cy="620" rx="310" ry="62" fill="#38bdf8" opacity=".2"/>
+  <rect x="440" y="570" width="320" height="90" rx="14" fill="#1e293b" stroke="#7dd3fc" stroke-opacity=".4" stroke-width="4"/>
+  <path d="M475 585 V645 M525 585 V645 M575 585 V645 M625 585 V645 M675 585 V645 M725 585 V645" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+</svg>

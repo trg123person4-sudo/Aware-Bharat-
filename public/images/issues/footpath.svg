@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="skyF" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#051336"/><stop offset="100%" stop-color="#0a2463"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyF)"/>
+  <polygon points="0,480 1200,480 1200,800 0,800" fill="#07193f"/>
+  <polygon points="120,480 1080,480 1200,640 0,640" fill="#143d99"/>
+  <rect x="430" y="420" width="340" height="140" rx="16" fill="#FF9933" opacity=".35" stroke="#FF671F" stroke-opacity=".65" stroke-width="4"/>
+  <line x1="250" y1="560" x2="950" y2="560" stroke="#e2e8f0" stroke-width="5" stroke-dasharray="30 22" opacity=".45"/>
+</svg>

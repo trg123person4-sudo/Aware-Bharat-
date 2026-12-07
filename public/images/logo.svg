@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="abShield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143d99"/>
+      <stop offset="55%" stop-color="#0a2463"/>
+      <stop offset="100%" stop-color="#051336"/>
+    </linearGradient>
+    <linearGradient id="abTricolor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF671F"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#046A38"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4 9 12v17c0 14.5 9.8 27.6 23 31 13.2-3.4 23-16.5 23-31V12L32 4z" fill="url(#abShield)" stroke="url(#abTricolor)" stroke-width="2.2"/>
+  <path d="M16 14.5h32" stroke="#FF671F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 16c-6.8 0-12.2 5.2-12.2 11.8 0 8.5 12.2 20.2 12.2 20.2s12.2-11.7 12.2-20.2C44.2 21.2 38.8 16 32 16z" fill="#ffffff"/>
+  <circle cx="32" cy="27.6" r="5.5" fill="none" stroke="#0a2463" stroke-width="1.8"/>
+  <circle cx="32" cy="27.6" r="2.2" fill="#FF671F"/>
+  <path d="M22.5 51c3 2.5 6.2 4.1 9.5 5 3.3-.9 6.5-2.5 9.5-5" stroke="#046A38" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
